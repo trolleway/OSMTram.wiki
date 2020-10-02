@@ -4,9 +4,10 @@ Welcome to the OSMTram wiki!
 
 ## Level 1
 
-[] РФ - сделать 12 крупнейших городов
-[] Баг с вываливанием в Екабе 
-[] Убрать platform https://github.com/trolleway/osmot/issues/12
+    * [ ] РФ - сделать 12 крупнейших городов
+    * [ ] Баг с вываливанием в Екабе 
+    * [ ] Убрать platform https://github.com/trolleway/osmot/issues/12
+
 [] Экспорт Bundle с файлами
 [] Экспорт проектов QGIS для каждого города. Они же будут нужны для отладки и кастомного экспорта в ruwiki
 [] Железные дороги. Тянуть из релиза с https://github.com/trolleway/russian-railways-simplegeodata
